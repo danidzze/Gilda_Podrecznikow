@@ -5,7 +5,7 @@ export const product = {
     klasa: "Weterynarz",
     cena: "100pln",
     stan: "Dobry",
-    sprzedana: false
+    sprzedana: "Nie"
  
 };
 
